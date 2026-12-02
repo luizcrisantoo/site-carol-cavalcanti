@@ -1,0 +1,9 @@
+/* Paleta do consultório da Dra. Carol (rosa antigo da mesa, dourado da placa) */
+:root {
+  --brand: #9a5a6c; --brand-strong: #7a3f52; --brand-deep: #5e2f3f; --gold: #f0d6c8; --accent: #c98f9f; --wine: #3d1f29; --wine-deep: #2b151d;
+  --bg-1: #fcf8f7; --bg-2: #f7ede9; --bg-3: #efdfd9; --bg-4: #7a3f52; --bg-5: #6b3546; --bg-6: #5e2f3f; --bg-7: #3e1d28;
+  --text: #2f1a21; --text-muted: #5f4a50; --text-on-dark: #fbf8f6; --text-on-dark-muted: #ecdde0; --line: #ecdfdc;
+  --font-title: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
